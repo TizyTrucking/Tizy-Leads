@@ -1,0 +1,12 @@
+import Link from 'next/link';
+
+export const metadata = { title: "How it works" };
+
+export default function Page() {
+  return (
+    <>
+
+<section className="phead"><div className="lab">HOW IT WORKS</div><h1>From first visit to <span className="serif">first call</span>.</h1><p className="sub">No long setup. Try the data, pick a package and start calling.</p></section><section style={{ paddingTop: "40px" }}><div className="grid"><div className="glass pop step"><b>01</b><div className="ttl">Try the demo</div><div className="dim">Preview sample carriers and the basic filters. No account needed.</div></div><div className="glass pop step"><b>02</b><div className="ttl">Choose a package</div><div className="dim">Basic, Standard or Premium. Book a call if you have questions.</div></div><div className="glass pop step"><b>03</b><div className="ttl">Pay online</div><div className="dim">Enter your email. Access is sent there once payment is confirmed.</div></div><div className="glass pop step"><b>04</b><div className="ttl">Use your dashboard</div><div className="dim">Search, copy and download for 30 days. Renew to keep going.</div></div></div></section><section><div className="lab">OUR DATA PROMISE</div><h2>How we keep records <span className="serif">trustworthy</span>.</h2><div className="grid"><div className="glass pop"><div className="ttl">Carriers only</div><div className="dim">The database holds carrier companies and nothing else.</div></div><div className="glass pop"><div className="ttl">Verified first</div><div className="dim">Each record is checked for carrier, active status and authority before it is added.</div></div><div className="glass pop"><div className="ttl">Sources respected</div><div className="dim">We check each source’s terms before using its data.</div></div><div className="glass pop"><div className="ttl">Always dated</div><div className="dim">Every record shows when it was last verified.</div></div><div className="glass pop"><div className="ttl">No invented data</div><div className="dim">If a source does not provide a field, it stays empty.</div></div><div className="glass pop"><div className="ttl">Shared, not exclusive</div><div className="dim">Leads are shared between subscribers, and we say so up front.</div></div></div></section><div className="cta2"><h2>Ready to <span className="serif">start</span>?</h2><p style={{ margin: "0 auto", maxWidth: "520px", fontSize: "17px" }}>Open the demo or talk to us.</p><Link className="btn" href="/demo">Try the demo</Link></div>
+    </>
+  );
+}

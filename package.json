@@ -1,0 +1,24 @@
+{
+  "name": "tizy-leads",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "migrate": "node scripts/migrate.mjs",
+    "create-admin": "node scripts/create-admin.mjs",
+    "test": "node test/unit.mjs && node test/run-routes.mjs && node test/render.mjs && node test/pages.mjs",
+    "seed": "node scripts/seed-sample.mjs && node scripts/seed-research.mjs"
+  },
+  "dependencies": {
+    "next": "^15.0.0",
+    "pg": "^8.11.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "gsap": "^3.12.5"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0"
+  }
+}

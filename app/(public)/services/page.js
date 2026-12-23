@@ -1,0 +1,12 @@
+import Link from 'next/link';
+
+export const metadata = { title: "Services" };
+
+export default function Page() {
+  return (
+    <>
+
+<section className="phead"><div className="lab">SERVICES</div><h1>More than data. <span className="serif">A full solution.</span></h1><p className="sub">We build and run the same tools for our own dispatch work. If they would help your business, we can build them for you.</p></section><section style={{ paddingTop: "40px" }}><div className="grid"><div className="glass pop"><div className="ttl">Scrapers</div><div className="dim">Automated data collection shaped around the sources and fields your business needs.</div></div><div className="glass pop"><div className="ttl">CRM</div><div className="dim">A system to track leads, calls, notes and follow-ups in one place.</div></div><div className="glass pop"><div className="ttl">Dialers</div><div className="dim">Calling tools set up around how your team actually works.</div></div><div className="glass pop"><div className="ttl">Websites</div><div className="dim">Modern, fast websites that present your company clearly.</div></div><div className="glass pop"><div className="ttl">Ads and lead collection</div><div className="dim">Run ads in the US and Canada and collect hot leads for your business.</div></div><div className="glass pop"><div className="ttl">Custom package</div><div className="dim">Tell us your business and we will put together a plan around it.</div></div></div></section><section><div className="lab">HOW WE WORK</div><h2>Simple, <span className="serif">step by step</span>.</h2><div className="grid"><div className="glass pop"><div className="ttl">1. Talk</div><div className="dim">Book a call and tell us what your business does and what slows it down.</div></div><div className="glass pop"><div className="ttl">2. Plan</div><div className="dim">We suggest the tools or services that fit, and agree scope and price.</div></div><div className="glass pop"><div className="ttl">3. Build and deliver</div><div className="dim">We build it, hand it over and stay available for changes.</div></div></div></section><div className="cta2"><h2>Tell us what <span className="serif">you need</span>.</h2><p style={{ margin: "0 auto", maxWidth: "520px", fontSize: "17px" }}>Every package can be extended with services for your business.</p><Link className="btn" href="/book">Book a call</Link></div>
+    </>
+  );
+}
